@@ -1,0 +1,559 @@
+{
+  "model": "mlp",
+  "best_config": {
+    "hidden_layer_sizes": [
+      256,
+      128
+    ],
+    "alpha": 0.05,
+    "learning_rate_init": 0.01,
+    "max_iter": 300
+  },
+  "best_macro_f1": 0.9393538812932551,
+  "test_accuracy": 0.9528301886792453,
+  "test_balanced_accuracy": 0.9509153353226297,
+  "test_macro_f1": 0.9398887482287922,
+  "feature_importance": {},
+  "all_cv_results": [
+    {
+      "config": {
+        "hidden_layer_sizes": [
+          256
+        ],
+        "alpha": 0.01,
+        "learning_rate_init": 0.005,
+        "max_iter": 300
+      },
+      "mean_cv_score": 0.9270069845355058
+    },
+    {
+      "config": {
+        "hidden_layer_sizes": [
+          256
+        ],
+        "alpha": 0.01,
+        "learning_rate_init": 0.01,
+        "max_iter": 300
+      },
+      "mean_cv_score": 0.9230445071562693
+    },
+    {
+      "config": {
+        "hidden_layer_sizes": [
+          256
+        ],
+        "alpha": 0.01,
+        "learning_rate_init": 0.02,
+        "max_iter": 300
+      },
+      "mean_cv_score": 0.9254508610719446
+    },
+    {
+      "config": {
+        "hidden_layer_sizes": [
+          256
+        ],
+        "alpha": 0.05,
+        "learning_rate_init": 0.005,
+        "max_iter": 300
+      },
+      "mean_cv_score": 0.9307301505996879
+    },
+    {
+      "config": {
+        "hidden_layer_sizes": [
+          256
+        ],
+        "alpha": 0.05,
+        "learning_rate_init": 0.01,
+        "max_iter": 300
+      },
+      "mean_cv_score": 0.9227543875652341
+    },
+    {
+      "config": {
+        "hidden_layer_sizes": [
+          256
+        ],
+        "alpha": 0.05,
+        "learning_rate_init": 0.02,
+        "max_iter": 300
+      },
+      "mean_cv_score": 0.9209923449599767
+    },
+    {
+      "config": {
+        "hidden_layer_sizes": [
+          256
+        ],
+        "alpha": 0.1,
+        "learning_rate_init": 0.005,
+        "max_iter": 300
+      },
+      "mean_cv_score": 0.9254611074463044
+    },
+    {
+      "config": {
+        "hidden_layer_sizes": [
+          256
+        ],
+        "alpha": 0.1,
+        "learning_rate_init": 0.01,
+        "max_iter": 300
+      },
+      "mean_cv_score": 0.9251304837906946
+    },
+    {
+      "config": {
+        "hidden_layer_sizes": [
+          256
+        ],
+        "alpha": 0.1,
+        "learning_rate_init": 0.02,
+        "max_iter": 300
+      },
+      "mean_cv_score": 0.9219887223553156
+    },
+    {
+      "config": {
+        "hidden_layer_sizes": [
+          128,
+          64
+        ],
+        "alpha": 0.01,
+        "learning_rate_init": 0.005,
+        "max_iter": 300
+      },
+      "mean_cv_score": 0.9378681866010956
+    },
+    {
+      "config": {
+        "hidden_layer_sizes": [
+          128,
+          64
+        ],
+        "alpha": 0.01,
+        "learning_rate_init": 0.01,
+        "max_iter": 300
+      },
+      "mean_cv_score": 0.9362540776319481
+    },
+    {
+      "config": {
+        "hidden_layer_sizes": [
+          128,
+          64
+        ],
+        "alpha": 0.01,
+        "learning_rate_init": 0.02,
+        "max_iter": 300
+      },
+      "mean_cv_score": 0.9267037078360654
+    },
+    {
+      "config": {
+        "hidden_layer_sizes": [
+          128,
+          64
+        ],
+        "alpha": 0.05,
+        "learning_rate_init": 0.005,
+        "max_iter": 300
+      },
+      "mean_cv_score": 0.9354662226871364
+    },
+    {
+      "config": {
+        "hidden_layer_sizes": [
+          128,
+          64
+        ],
+        "alpha": 0.05,
+        "learning_rate_init": 0.01,
+        "max_iter": 300
+      },
+      "mean_cv_score": 0.936378684199019
+    },
+    {
+      "config": {
+        "hidden_layer_sizes": [
+          128,
+          64
+        ],
+        "alpha": 0.05,
+        "learning_rate_init": 0.02,
+        "max_iter": 300
+      },
+      "mean_cv_score": 0.9319664677830243
+    },
+    {
+      "config": {
+        "hidden_layer_sizes": [
+          128,
+          64
+        ],
+        "alpha": 0.1,
+        "learning_rate_init": 0.005,
+        "max_iter": 300
+      },
+      "mean_cv_score": 0.9381161443009935
+    },
+    {
+      "config": {
+        "hidden_layer_sizes": [
+          128,
+          64
+        ],
+        "alpha": 0.1,
+        "learning_rate_init": 0.01,
+        "max_iter": 300
+      },
+      "mean_cv_score": 0.9339720392662569
+    },
+    {
+      "config": {
+        "hidden_layer_sizes": [
+          128,
+          64
+        ],
+        "alpha": 0.1,
+        "learning_rate_init": 0.02,
+        "max_iter": 300
+      },
+      "mean_cv_score": 0.9300125550568437
+    },
+    {
+      "config": {
+        "hidden_layer_sizes": [
+          256,
+          128
+        ],
+        "alpha": 0.01,
+        "learning_rate_init": 0.005,
+        "max_iter": 300
+      },
+      "mean_cv_score": 0.9353676561202576
+    },
+    {
+      "config": {
+        "hidden_layer_sizes": [
+          256,
+          128
+        ],
+        "alpha": 0.01,
+        "learning_rate_init": 0.01,
+        "max_iter": 300
+      },
+      "mean_cv_score": 0.9373061264555413
+    },
+    {
+      "config": {
+        "hidden_layer_sizes": [
+          256,
+          128
+        ],
+        "alpha": 0.01,
+        "learning_rate_init": 0.02,
+        "max_iter": 300
+      },
+      "mean_cv_score": 0.9294231790288808
+    },
+    {
+      "config": {
+        "hidden_layer_sizes": [
+          256,
+          128
+        ],
+        "alpha": 0.05,
+        "learning_rate_init": 0.005,
+        "max_iter": 300
+      },
+      "mean_cv_score": 0.9349532925777357
+    },
+    {
+      "config": {
+        "hidden_layer_sizes": [
+          256,
+          128
+        ],
+        "alpha": 0.05,
+        "learning_rate_init": 0.01,
+        "max_iter": 300
+      },
+      "mean_cv_score": 0.9393538812932551
+    },
+    {
+      "config": {
+        "hidden_layer_sizes": [
+          256,
+          128
+        ],
+        "alpha": 0.05,
+        "learning_rate_init": 0.02,
+        "max_iter": 300
+      },
+      "mean_cv_score": 0.9311737950606478
+    },
+    {
+      "config": {
+        "hidden_layer_sizes": [
+          256,
+          128
+        ],
+        "alpha": 0.1,
+        "learning_rate_init": 0.005,
+        "max_iter": 300
+      },
+      "mean_cv_score": 0.9333740394303691
+    },
+    {
+      "config": {
+        "hidden_layer_sizes": [
+          256,
+          128
+        ],
+        "alpha": 0.1,
+        "learning_rate_init": 0.01,
+        "max_iter": 300
+      },
+      "mean_cv_score": 0.9318932149420661
+    },
+    {
+      "config": {
+        "hidden_layer_sizes": [
+          256,
+          128
+        ],
+        "alpha": 0.1,
+        "learning_rate_init": 0.02,
+        "max_iter": 300
+      },
+      "mean_cv_score": 0.9303899500782628
+    },
+    {
+      "config": {
+        "hidden_layer_sizes": [
+          512,
+          256
+        ],
+        "alpha": 0.01,
+        "learning_rate_init": 0.005,
+        "max_iter": 300
+      },
+      "mean_cv_score": 0.9330280237912438
+    },
+    {
+      "config": {
+        "hidden_layer_sizes": [
+          512,
+          256
+        ],
+        "alpha": 0.01,
+        "learning_rate_init": 0.01,
+        "max_iter": 300
+      },
+      "mean_cv_score": 0.9376140899011635
+    },
+    {
+      "config": {
+        "hidden_layer_sizes": [
+          512,
+          256
+        ],
+        "alpha": 0.01,
+        "learning_rate_init": 0.02,
+        "max_iter": 300
+      },
+      "mean_cv_score": 0.9283857470464764
+    },
+    {
+      "config": {
+        "hidden_layer_sizes": [
+          512,
+          256
+        ],
+        "alpha": 0.05,
+        "learning_rate_init": 0.005,
+        "max_iter": 300
+      },
+      "mean_cv_score": 0.9368970734044426
+    },
+    {
+      "config": {
+        "hidden_layer_sizes": [
+          512,
+          256
+        ],
+        "alpha": 0.05,
+        "learning_rate_init": 0.01,
+        "max_iter": 300
+      },
+      "mean_cv_score": 0.9390397274631821
+    },
+    {
+      "config": {
+        "hidden_layer_sizes": [
+          512,
+          256
+        ],
+        "alpha": 0.05,
+        "learning_rate_init": 0.02,
+        "max_iter": 300
+      },
+      "mean_cv_score": 0.9339531888101723
+    },
+    {
+      "config": {
+        "hidden_layer_sizes": [
+          512,
+          256
+        ],
+        "alpha": 0.1,
+        "learning_rate_init": 0.005,
+        "max_iter": 300
+      },
+      "mean_cv_score": 0.934855768209599
+    },
+    {
+      "config": {
+        "hidden_layer_sizes": [
+          512,
+          256
+        ],
+        "alpha": 0.1,
+        "learning_rate_init": 0.01,
+        "max_iter": 300
+      },
+      "mean_cv_score": 0.9371332346731128
+    },
+    {
+      "config": {
+        "hidden_layer_sizes": [
+          512,
+          256
+        ],
+        "alpha": 0.1,
+        "learning_rate_init": 0.02,
+        "max_iter": 300
+      },
+      "mean_cv_score": 0.9286781764355917
+    },
+    {
+      "config": {
+        "hidden_layer_sizes": [
+          256,
+          128,
+          64
+        ],
+        "alpha": 0.01,
+        "learning_rate_init": 0.005,
+        "max_iter": 300
+      },
+      "mean_cv_score": 0.9359077462572623
+    },
+    {
+      "config": {
+        "hidden_layer_sizes": [
+          256,
+          128,
+          64
+        ],
+        "alpha": 0.01,
+        "learning_rate_init": 0.01,
+        "max_iter": 300
+      },
+      "mean_cv_score": 0.9310603228073104
+    },
+    {
+      "config": {
+        "hidden_layer_sizes": [
+          256,
+          128,
+          64
+        ],
+        "alpha": 0.01,
+        "learning_rate_init": 0.02,
+        "max_iter": 300
+      },
+      "mean_cv_score": 0.9307877840793702
+    },
+    {
+      "config": {
+        "hidden_layer_sizes": [
+          256,
+          128,
+          64
+        ],
+        "alpha": 0.05,
+        "learning_rate_init": 0.005,
+        "max_iter": 300
+      },
+      "mean_cv_score": 0.9388136244281853
+    },
+    {
+      "config": {
+        "hidden_layer_sizes": [
+          256,
+          128,
+          64
+        ],
+        "alpha": 0.05,
+        "learning_rate_init": 0.01,
+        "max_iter": 300
+      },
+      "mean_cv_score": 0.9360467305866893
+    },
+    {
+      "config": {
+        "hidden_layer_sizes": [
+          256,
+          128,
+          64
+        ],
+        "alpha": 0.05,
+        "learning_rate_init": 0.02,
+        "max_iter": 300
+      },
+      "mean_cv_score": 0.9276244782701333
+    },
+    {
+      "config": {
+        "hidden_layer_sizes": [
+          256,
+          128,
+          64
+        ],
+        "alpha": 0.1,
+        "learning_rate_init": 0.005,
+        "max_iter": 300
+      },
+      "mean_cv_score": 0.9328805153659687
+    },
+    {
+      "config": {
+        "hidden_layer_sizes": [
+          256,
+          128,
+          64
+        ],
+        "alpha": 0.1,
+        "learning_rate_init": 0.01,
+        "max_iter": 300
+      },
+      "mean_cv_score": 0.9337634024771984
+    },
+    {
+      "config": {
+        "hidden_layer_sizes": [
+          256,
+          128,
+          64
+        ],
+        "alpha": 0.1,
+        "learning_rate_init": 0.02,
+        "max_iter": 300
+      },
+      "mean_cv_score": 0.9322558898219437
+    }
+  ]
+}

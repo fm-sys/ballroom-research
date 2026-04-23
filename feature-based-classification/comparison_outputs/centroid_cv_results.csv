@@ -1,0 +1,3 @@
+distance_metric,mean_cv_score
+euclidean,0.7493
+manhattan,0.7316

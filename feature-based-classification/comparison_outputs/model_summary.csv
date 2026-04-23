@@ -1,0 +1,2 @@
+model,best_macro_f1,test_accuracy,test_balanced_accuracy,test_macro_f1
+mlp,0.9393538812932551,0.9528301886792453,0.9509153353226297,0.9398887482287922

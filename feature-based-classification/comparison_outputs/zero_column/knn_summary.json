@@ -1,0 +1,14 @@
+{
+  "model": "knn",
+  "best_config": {
+    "n_neighbors": 8,
+    "metric": "manhattan",
+    "weights": "distance"
+  },
+  "best_macro_f1": 0.8948200888454739,
+  "test_accuracy": 0.788480635551142,
+  "test_balanced_accuracy": 0.775820971315886,
+  "test_macro_f1": 0.7798928595827992,
+  "feature_importance": {},
+  "all_cv_results": []
+}

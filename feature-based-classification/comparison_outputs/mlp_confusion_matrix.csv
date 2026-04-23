@@ -1,0 +1,11 @@
+,cha-cha,jive,paso-doble,quickstep,rumba,samba,slow-waltz,slowfox,tango,viennese-waltz
+cha-cha,225,0,5,0,4,1,0,0,13,0
+jive,1,189,0,0,0,1,0,0,0,0
+paso-doble,1,0,33,0,0,0,0,0,1,0
+quickstep,0,3,0,186,2,4,0,0,0,0
+rumba,4,0,2,5,244,1,0,1,2,0
+samba,0,0,0,5,5,239,0,0,0,0
+slow-waltz,0,0,1,0,0,0,271,0,0,4
+slowfox,1,1,1,1,0,0,0,235,1,0
+tango,9,0,4,0,0,1,0,1,171,0
+viennese-waltz,0,0,1,0,0,0,8,0,0,126

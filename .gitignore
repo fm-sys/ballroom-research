@@ -1,0 +1,6 @@
+.idea
+.venv
+__pycache__
+temp_spectrogram.png
+temp_loopback_record.wav
+*.mp3

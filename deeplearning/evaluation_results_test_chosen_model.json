@@ -1,0 +1,150 @@
+{
+  "metadata": {
+    "timestamp": "2026-04-20T13:01:36.079080",
+    "model_path": "chosen_model.pth",
+    "dataset_root": "/home/fmeyer/imgs",
+    "split": "test"
+  },
+  "segment_level": {
+    "overall": {
+      "total_segments": 18125,
+      "correct": 17495,
+      "accuracy_percent": 96.5241,
+      "balanced_accuracy_percent": 96.5217,
+      "macro_f1": 0.96217
+    },
+    "per_class": {
+      "cha-cha": {
+        "total": 2232,
+        "correct": 2104,
+        "accuracy_percent": 94.27,
+        "f1_score": 0.955712
+      },
+      "jive": {
+        "total": 1719,
+        "correct": 1683,
+        "accuracy_percent": 97.91,
+        "f1_score": 0.984211
+      },
+      "paso-doble": {
+        "total": 315,
+        "correct": 306,
+        "accuracy_percent": 97.14,
+        "f1_score": 0.93865
+      },
+      "quickstep": {
+        "total": 1754,
+        "correct": 1662,
+        "accuracy_percent": 94.75,
+        "f1_score": 0.949986
+      },
+      "rumba": {
+        "total": 2331,
+        "correct": 2236,
+        "accuracy_percent": 95.92,
+        "f1_score": 0.967128
+      },
+      "samba": {
+        "total": 2241,
+        "correct": 2172,
+        "accuracy_percent": 96.92,
+        "f1_score": 0.964048
+      },
+      "slow-waltz": {
+        "total": 2484,
+        "correct": 2437,
+        "accuracy_percent": 98.11,
+        "f1_score": 0.976167
+      },
+      "slowfox": {
+        "total": 2160,
+        "correct": 2111,
+        "accuracy_percent": 97.73,
+        "f1_score": 0.97981
+      },
+      "tango": {
+        "total": 1674,
+        "correct": 1625,
+        "accuracy_percent": 97.07,
+        "f1_score": 0.951684
+      },
+      "viennese-waltz": {
+        "total": 1215,
+        "correct": 1159,
+        "accuracy_percent": 95.39,
+        "f1_score": 0.954302
+      }
+    }
+  },
+  "track_level": {
+    "overall": {
+      "total_tracks": 2014,
+      "correct": 1975,
+      "accuracy_percent": 98.0636,
+      "balanced_accuracy_percent": 97.9357,
+      "macro_f1": 0.978101
+    },
+    "per_class": {
+      "cha-cha": {
+        "total": 248,
+        "correct": 237,
+        "accuracy_percent": 95.56,
+        "f1_score": 0.96146
+      },
+      "jive": {
+        "total": 191,
+        "correct": 190,
+        "accuracy_percent": 99.48,
+        "f1_score": 0.994764
+      },
+      "paso-doble": {
+        "total": 35,
+        "correct": 34,
+        "accuracy_percent": 97.14,
+        "f1_score": 0.957746
+      },
+      "quickstep": {
+        "total": 195,
+        "correct": 190,
+        "accuracy_percent": 97.44,
+        "f1_score": 0.974359
+      },
+      "rumba": {
+        "total": 259,
+        "correct": 253,
+        "accuracy_percent": 97.68,
+        "f1_score": 0.986355
+      },
+      "samba": {
+        "total": 249,
+        "correct": 247,
+        "accuracy_percent": 99.2,
+        "f1_score": 0.986028
+      },
+      "slow-waltz": {
+        "total": 276,
+        "correct": 275,
+        "accuracy_percent": 99.64,
+        "f1_score": 0.989209
+      },
+      "slowfox": {
+        "total": 240,
+        "correct": 236,
+        "accuracy_percent": 98.33,
+        "f1_score": 0.991597
+      },
+      "tango": {
+        "total": 186,
+        "correct": 182,
+        "accuracy_percent": 97.85,
+        "f1_score": 0.965517
+      },
+      "viennese-waltz": {
+        "total": 135,
+        "correct": 131,
+        "accuracy_percent": 97.04,
+        "f1_score": 0.973978
+      }
+    }
+  }
+}

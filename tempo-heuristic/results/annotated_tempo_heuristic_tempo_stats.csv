@@ -1,0 +1,52 @@
+tempo,predicted_dance,total_tracks,majority_count,majority_percentage,num_different_styles,dance_distribution
+15,rumba,1,1,100.0,1,{'rumba': 1}
+16,slowfox,1,1,100.0,1,{'slowfox': 1}
+17,rumba,2,2,100.0,1,{'rumba': 2}
+18,rumba,2,2,100.0,1,{'rumba': 2}
+19,rumba,12,11,91.66666666666666,2,"{'rumba': 11, 'slowfox': 1}"
+20,rumba,20,18,90.0,3,"{'rumba': 18, 'slow-waltz': 1, 'slowfox': 1}"
+21,rumba,29,28,96.55172413793103,2,"{'rumba': 28, 'cha-cha': 1}"
+22,rumba,75,75,100.0,1,{'rumba': 75}
+23,rumba,205,198,96.58536585365853,3,"{'rumba': 198, 'slowfox': 4, 'cha-cha': 3}"
+24,rumba,565,555,98.23008849557522,5,"{'rumba': 555, 'cha-cha': 4, 'slow-waltz': 3, 'slowfox': 2, 'samba': 1}"
+25,rumba,1497,1473,98.39679358717434,5,"{'rumba': 1473, 'cha-cha': 12, 'slowfox': 9, 'slow-waltz': 2, 'tango': 1}"
+26,rumba,204,165,80.88235294117648,5,"{'rumba': 165, 'cha-cha': 21, 'slowfox': 12, 'slow-waltz': 5, 'tango': 1}"
+27,slowfox,116,43,37.06896551724138,7,"{'slowfox': 43, 'rumba': 39, 'slow-waltz': 17, 'cha-cha': 13, 'tango': 2, 'paso-doble': 1, 'jive': 1}"
+28,slowfox,1797,948,52.75459098497496,6,"{'slowfox': 948, 'slow-waltz': 804, 'cha-cha': 26, 'rumba': 10, 'tango': 6, 'jive': 3}"
+29,slow-waltz,3196,1820,56.94618272841051,7,"{'slow-waltz': 1820, 'slowfox': 1322, 'cha-cha': 36, 'tango': 8, 'jive': 5, 'rumba': 4, 'paso-doble': 1}"
+30,cha-cha,628,429,68.31210191082803,6,"{'cha-cha': 429, 'slow-waltz': 91, 'tango': 51, 'slowfox': 46, 'jive': 7, 'rumba': 4}"
+31,cha-cha,2098,1877,89.46615824594852,6,"{'cha-cha': 1877, 'tango': 199, 'slow-waltz': 10, 'jive': 8, 'rumba': 3, 'slowfox': 1}"
+32,tango,1630,1555,95.39877300613497,6,"{'tango': 1555, 'cha-cha': 50, 'jive': 21, 'slow-waltz': 2, 'slowfox': 1, 'rumba': 1}"
+33,tango,81,41,50.617283950617285,5,"{'tango': 41, 'jive': 31, 'cha-cha': 7, 'slow-waltz': 1, 'rumba': 1}"
+34,jive,35,31,88.57142857142857,5,"{'jive': 31, 'slow-waltz': 1, 'tango': 1, 'samba': 1, 'cha-cha': 1}"
+35,jive,22,22,100.0,1,{'jive': 22}
+36,jive,55,53,96.36363636363636,2,"{'jive': 53, 'samba': 2}"
+37,jive,24,22,91.66666666666666,3,"{'jive': 22, 'samba': 1, 'cha-cha': 1}"
+38,jive,76,72,94.73684210526315,2,"{'jive': 72, 'samba': 4}"
+39,jive,23,21,91.30434782608695,2,"{'jive': 21, 'samba': 2}"
+40,jive,90,87,96.66666666666667,3,"{'jive': 87, 'samba': 2, 'viennese-waltz': 1}"
+41,jive,88,86,97.72727272727273,2,"{'jive': 86, 'samba': 2}"
+42,jive,330,319,96.66666666666667,5,"{'jive': 319, 'samba': 5, 'viennese-waltz': 3, 'quickstep': 2, 'paso-doble': 1}"
+43,jive,1070,1066,99.62616822429906,4,"{'jive': 1066, 'paso-doble': 2, 'quickstep': 1, 'samba': 1}"
+44,jive,59,48,81.35593220338984,3,"{'jive': 48, 'samba': 9, 'viennese-waltz': 2}"
+45,samba,24,12,50.0,4,"{'samba': 12, 'quickstep': 6, 'jive': 5, 'paso-doble': 1}"
+46,samba,22,11,50.0,4,"{'samba': 11, 'quickstep': 9, 'viennese-waltz': 1, 'jive': 1}"
+47,quickstep,20,16,80.0,3,"{'quickstep': 16, 'samba': 3, 'jive': 1}"
+48,quickstep,77,44,57.14285714285714,2,"{'quickstep': 44, 'samba': 33}"
+49,quickstep,166,114,68.67469879518072,2,"{'quickstep': 114, 'samba': 52}"
+50,quickstep,2772,1629,58.76623376623377,6,"{'quickstep': 1629, 'samba': 1127, 'viennese-waltz': 10, 'slowfox': 4, 'rumba': 1, 'paso-doble': 1}"
+51,samba,1229,1129,91.86330349877949,3,"{'samba': 1129, 'quickstep': 94, 'viennese-waltz': 6}"
+52,samba,82,51,62.19512195121951,3,"{'samba': 51, 'quickstep': 26, 'viennese-waltz': 5}"
+53,viennese-waltz,38,17,44.73684210526316,3,"{'viennese-waltz': 17, 'samba': 16, 'quickstep': 5}"
+54,viennese-waltz,26,13,50.0,4,"{'viennese-waltz': 13, 'samba': 8, 'quickstep': 3, 'paso-doble': 2}"
+55,viennese-waltz,29,19,65.51724137931035,3,"{'viennese-waltz': 19, 'samba': 5, 'paso-doble': 5}"
+56,viennese-waltz,34,32,94.11764705882352,2,"{'viennese-waltz': 32, 'samba': 2}"
+57,viennese-waltz,57,53,92.98245614035088,2,"{'viennese-waltz': 53, 'paso-doble': 4}"
+58,viennese-waltz,542,503,92.80442804428044,3,"{'viennese-waltz': 503, 'paso-doble': 35, 'samba': 4}"
+59,viennese-waltz,760,618,81.3157894736842,2,"{'viennese-waltz': 618, 'paso-doble': 142}"
+60,paso-doble,206,150,72.81553398058253,3,"{'paso-doble': 150, 'viennese-waltz': 52, 'samba': 4}"
+61,viennese-waltz,11,7,63.63636363636363,2,"{'viennese-waltz': 7, 'paso-doble': 4}"
+62,viennese-waltz,8,6,75.0,3,"{'viennese-waltz': 6, 'samba': 1, 'paso-doble': 1}"
+63,viennese-waltz,3,1,33.33333333333333,3,"{'viennese-waltz': 1, 'samba': 1, 'paso-doble': 1}"
+64,viennese-waltz,1,1,100.0,1,{'viennese-waltz': 1}
+65,samba,2,2,100.0,1,{'samba': 2}

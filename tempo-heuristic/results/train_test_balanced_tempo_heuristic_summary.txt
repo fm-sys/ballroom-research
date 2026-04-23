@@ -1,0 +1,20 @@
+TEMPO-BASED HEURISTIC CLASSIFIER - RESULTS
+==================================================
+
+Overall Accuracy: 83.02%
+Balanced Accuracy: 83.95%
+Macro F1 Score: 0.8013
+
+Per-Class F1 Scores:
+--------------------------------------------------
+--------------------------------------------------
+cha-cha             : 0.8107
+jive                : 0.8818
+paso-doble          : 0.4648
+quickstep           : 0.8665
+rumba               : 0.7733
+samba               : 0.6438
+slow-waltz          : 0.9495
+slowfox             : 0.9307
+tango               : 0.9016
+viennese-waltz      : 0.7901

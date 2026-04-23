@@ -1,0 +1,3 @@
+The data was collected in compliance with §60d of the German Copyright Act (text and data mining for scientific research purposes).
+This dataset is a processed derivative work created for research purposes. To respect the database producer's rights, all direct links to media files and internal identifiers have been removed.
+To the extent possible under law, the dataset is licensed under CC BY-NC 4.0.

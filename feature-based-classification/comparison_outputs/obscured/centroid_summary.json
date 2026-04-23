@@ -1,0 +1,12 @@
+{
+  "model": "centroid",
+  "best_config": {
+    "distance_metric": "euclidean"
+  },
+  "best_macro_f1": 0.74928195082194,
+  "test_accuracy": 0.6916583912611718,
+  "test_balanced_accuracy": 0.6975139532600354,
+  "test_macro_f1": 0.6791125989527618,
+  "feature_importance": {},
+  "all_cv_results": []
+}

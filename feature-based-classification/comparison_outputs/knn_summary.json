@@ -1,0 +1,351 @@
+{
+  "model": "knn",
+  "best_config": {
+    "n_neighbors": 8,
+    "metric": "manhattan",
+    "weights": "distance"
+  },
+  "best_macro_f1": 0.8948200888454739,
+  "test_accuracy": 0.9180734856007945,
+  "test_balanced_accuracy": 0.8993550312168098,
+  "test_macro_f1": 0.9071011920738539,
+  "feature_importance": {},
+  "all_cv_results": [
+    {
+      "config": {
+        "n_neighbors": 1,
+        "metric": "euclidean",
+        "weights": "uniform"
+      },
+      "mean_cv_score": 0.8525767574504769
+    },
+    {
+      "config": {
+        "n_neighbors": 1,
+        "metric": "euclidean",
+        "weights": "distance"
+      },
+      "mean_cv_score": 0.8525767574504769
+    },
+    {
+      "config": {
+        "n_neighbors": 1,
+        "metric": "manhattan",
+        "weights": "uniform"
+      },
+      "mean_cv_score": 0.858759974391859
+    },
+    {
+      "config": {
+        "n_neighbors": 1,
+        "metric": "manhattan",
+        "weights": "distance"
+      },
+      "mean_cv_score": 0.858759974391859
+    },
+    {
+      "config": {
+        "n_neighbors": 1,
+        "metric": "cosine",
+        "weights": "uniform"
+      },
+      "mean_cv_score": 0.8431322931102174
+    },
+    {
+      "config": {
+        "n_neighbors": 1,
+        "metric": "cosine",
+        "weights": "distance"
+      },
+      "mean_cv_score": 0.8431322931102174
+    },
+    {
+      "config": {
+        "n_neighbors": 2,
+        "metric": "euclidean",
+        "weights": "uniform"
+      },
+      "mean_cv_score": 0.8417042553050917
+    },
+    {
+      "config": {
+        "n_neighbors": 2,
+        "metric": "euclidean",
+        "weights": "distance"
+      },
+      "mean_cv_score": 0.8525767574504769
+    },
+    {
+      "config": {
+        "n_neighbors": 2,
+        "metric": "manhattan",
+        "weights": "uniform"
+      },
+      "mean_cv_score": 0.8488894833819888
+    },
+    {
+      "config": {
+        "n_neighbors": 2,
+        "metric": "manhattan",
+        "weights": "distance"
+      },
+      "mean_cv_score": 0.858759974391859
+    },
+    {
+      "config": {
+        "n_neighbors": 2,
+        "metric": "cosine",
+        "weights": "uniform"
+      },
+      "mean_cv_score": 0.840358953391911
+    },
+    {
+      "config": {
+        "n_neighbors": 2,
+        "metric": "cosine",
+        "weights": "distance"
+      },
+      "mean_cv_score": 0.8431322931102174
+    },
+    {
+      "config": {
+        "n_neighbors": 5,
+        "metric": "euclidean",
+        "weights": "uniform"
+      },
+      "mean_cv_score": 0.8804560431282882
+    },
+    {
+      "config": {
+        "n_neighbors": 5,
+        "metric": "euclidean",
+        "weights": "distance"
+      },
+      "mean_cv_score": 0.8817989548207006
+    },
+    {
+      "config": {
+        "n_neighbors": 5,
+        "metric": "manhattan",
+        "weights": "uniform"
+      },
+      "mean_cv_score": 0.8904376317531613
+    },
+    {
+      "config": {
+        "n_neighbors": 5,
+        "metric": "manhattan",
+        "weights": "distance"
+      },
+      "mean_cv_score": 0.8907441555674425
+    },
+    {
+      "config": {
+        "n_neighbors": 5,
+        "metric": "cosine",
+        "weights": "uniform"
+      },
+      "mean_cv_score": 0.8725907468781321
+    },
+    {
+      "config": {
+        "n_neighbors": 5,
+        "metric": "cosine",
+        "weights": "distance"
+      },
+      "mean_cv_score": 0.8722088506197181
+    },
+    {
+      "config": {
+        "n_neighbors": 7,
+        "metric": "euclidean",
+        "weights": "uniform"
+      },
+      "mean_cv_score": 0.8824301133283997
+    },
+    {
+      "config": {
+        "n_neighbors": 7,
+        "metric": "euclidean",
+        "weights": "distance"
+      },
+      "mean_cv_score": 0.8838546467770166
+    },
+    {
+      "config": {
+        "n_neighbors": 7,
+        "metric": "manhattan",
+        "weights": "uniform"
+      },
+      "mean_cv_score": 0.8918726595753055
+    },
+    {
+      "config": {
+        "n_neighbors": 7,
+        "metric": "manhattan",
+        "weights": "distance"
+      },
+      "mean_cv_score": 0.8931616712081919
+    },
+    {
+      "config": {
+        "n_neighbors": 7,
+        "metric": "cosine",
+        "weights": "uniform"
+      },
+      "mean_cv_score": 0.8731339027416837
+    },
+    {
+      "config": {
+        "n_neighbors": 7,
+        "metric": "cosine",
+        "weights": "distance"
+      },
+      "mean_cv_score": 0.875031983768651
+    },
+    {
+      "config": {
+        "n_neighbors": 8,
+        "metric": "euclidean",
+        "weights": "uniform"
+      },
+      "mean_cv_score": 0.8819778050528392
+    },
+    {
+      "config": {
+        "n_neighbors": 8,
+        "metric": "euclidean",
+        "weights": "distance"
+      },
+      "mean_cv_score": 0.8846736468777825
+    },
+    {
+      "config": {
+        "n_neighbors": 8,
+        "metric": "manhattan",
+        "weights": "uniform"
+      },
+      "mean_cv_score": 0.8915200739687889
+    },
+    {
+      "config": {
+        "n_neighbors": 8,
+        "metric": "manhattan",
+        "weights": "distance"
+      },
+      "mean_cv_score": 0.8948200888454739
+    },
+    {
+      "config": {
+        "n_neighbors": 8,
+        "metric": "cosine",
+        "weights": "uniform"
+      },
+      "mean_cv_score": 0.8728536894731939
+    },
+    {
+      "config": {
+        "n_neighbors": 8,
+        "metric": "cosine",
+        "weights": "distance"
+      },
+      "mean_cv_score": 0.8752523877613474
+    },
+    {
+      "config": {
+        "n_neighbors": 9,
+        "metric": "euclidean",
+        "weights": "uniform"
+      },
+      "mean_cv_score": 0.8833673358736155
+    },
+    {
+      "config": {
+        "n_neighbors": 9,
+        "metric": "euclidean",
+        "weights": "distance"
+      },
+      "mean_cv_score": 0.8841389856830549
+    },
+    {
+      "config": {
+        "n_neighbors": 9,
+        "metric": "manhattan",
+        "weights": "uniform"
+      },
+      "mean_cv_score": 0.8936854334778065
+    },
+    {
+      "config": {
+        "n_neighbors": 9,
+        "metric": "manhattan",
+        "weights": "distance"
+      },
+      "mean_cv_score": 0.8946228577352322
+    },
+    {
+      "config": {
+        "n_neighbors": 9,
+        "metric": "cosine",
+        "weights": "uniform"
+      },
+      "mean_cv_score": 0.8723527047658202
+    },
+    {
+      "config": {
+        "n_neighbors": 9,
+        "metric": "cosine",
+        "weights": "distance"
+      },
+      "mean_cv_score": 0.8748092772284499
+    },
+    {
+      "config": {
+        "n_neighbors": 10,
+        "metric": "euclidean",
+        "weights": "uniform"
+      },
+      "mean_cv_score": 0.8810914455568092
+    },
+    {
+      "config": {
+        "n_neighbors": 10,
+        "metric": "euclidean",
+        "weights": "distance"
+      },
+      "mean_cv_score": 0.8849099514756453
+    },
+    {
+      "config": {
+        "n_neighbors": 10,
+        "metric": "manhattan",
+        "weights": "uniform"
+      },
+      "mean_cv_score": 0.8906835012046492
+    },
+    {
+      "config": {
+        "n_neighbors": 10,
+        "metric": "manhattan",
+        "weights": "distance"
+      },
+      "mean_cv_score": 0.8945130534097114
+    },
+    {
+      "config": {
+        "n_neighbors": 10,
+        "metric": "cosine",
+        "weights": "uniform"
+      },
+      "mean_cv_score": 0.8728189861471407
+    },
+    {
+      "config": {
+        "n_neighbors": 10,
+        "metric": "cosine",
+        "weights": "distance"
+      },
+      "mean_cv_score": 0.8757377477647624
+    }
+  ]
+}

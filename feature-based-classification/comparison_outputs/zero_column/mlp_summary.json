@@ -1,0 +1,18 @@
+{
+  "model": "mlp",
+  "best_config": {
+    "hidden_layer_sizes": [
+      256,
+      128
+    ],
+    "alpha": 0.05,
+    "learning_rate_init": 0.01,
+    "max_iter": 300
+  },
+  "best_macro_f1": 0.9393538812932551,
+  "test_accuracy": 0.8306852035749752,
+  "test_balanced_accuracy": 0.8294583492484693,
+  "test_macro_f1": 0.8106873750940746,
+  "feature_importance": {},
+  "all_cv_results": []
+}

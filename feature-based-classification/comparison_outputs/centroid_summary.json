@@ -1,0 +1,25 @@
+{
+  "model": "centroid",
+  "best_config": {
+    "distance_metric": "euclidean"
+  },
+  "best_macro_f1": 0.74928195082194,
+  "test_accuracy": 0.766137040714995,
+  "test_balanced_accuracy": 0.7640555995945284,
+  "test_macro_f1": 0.7498626338510952,
+  "feature_importance": {},
+  "all_cv_results": [
+    {
+      "config": {
+        "distance_metric": "euclidean"
+      },
+      "mean_cv_score": 0.74928195082194
+    },
+    {
+      "config": {
+        "distance_metric": "manhattan"
+      },
+      "mean_cv_score": 0.7316323092354486
+    }
+  ]
+}

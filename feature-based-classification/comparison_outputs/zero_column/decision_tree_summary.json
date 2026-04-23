@@ -1,0 +1,15 @@
+{
+  "model": "decision_tree",
+  "best_config": {
+    "max_depth": 10,
+    "min_samples_split": 3,
+    "min_samples_leaf": 1,
+    "criterion": "gini"
+  },
+  "best_macro_f1": 0.9205158331094173,
+  "test_accuracy": 0.73733862959285,
+  "test_balanced_accuracy": 0.7305851783710569,
+  "test_macro_f1": 0.719500750555393,
+  "feature_importance": {},
+  "all_cv_results": []
+}

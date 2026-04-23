@@ -1,0 +1,96 @@
+tempo,predicted_dance,total_tracks,majority_count,majority_percentage,num_different_styles,dance_distribution
+56,slow-waltz,15,13,86.66666666666667,2,"{'slow-waltz': 13, 'slowfox': 2}"
+57,slow-waltz,5,4,80.0,2,"{'slow-waltz': 4, 'slowfox': 1}"
+58,slow-waltz,8,4,50.0,3,"{'slow-waltz': 4, 'viennese-waltz': 3, 'slowfox': 1}"
+59,slow-waltz,7,4,57.14285714285714,2,"{'slow-waltz': 4, 'viennese-waltz': 3}"
+60,slow-waltz,4,3,75.0,2,"{'slow-waltz': 3, 'rumba': 1}"
+61,slow-waltz,2,2,100.0,1,{'slow-waltz': 2}
+62,slow-waltz,2,2,100.0,1,{'slow-waltz': 2}
+63,slow-waltz,1,1,100.0,1,{'slow-waltz': 1}
+64,tango,1,1,100.0,1,{'tango': 1}
+65,tango,4,2,50.0,3,"{'tango': 2, 'slow-waltz': 1, 'slowfox': 1}"
+66,tango,1,1,100.0,1,{'tango': 1}
+67,samba,2,1,50.0,2,"{'samba': 1, 'paso-doble': 1}"
+70,slow-waltz,1,1,100.0,1,{'slow-waltz': 1}
+71,slow-waltz,2,2,100.0,1,{'slow-waltz': 2}
+72,slow-waltz,1,1,100.0,1,{'slow-waltz': 1}
+75,rumba,5,3,60.0,3,"{'rumba': 3, 'slow-waltz': 1, 'slowfox': 1}"
+76,slow-waltz,8,4,50.0,2,"{'slow-waltz': 4, 'rumba': 4}"
+77,rumba,2,2,100.0,1,{'rumba': 2}
+78,slow-waltz,7,5,71.42857142857143,3,"{'slow-waltz': 5, 'tango': 1, 'rumba': 1}"
+79,rumba,4,3,75.0,2,"{'rumba': 3, 'slow-waltz': 1}"
+80,slow-waltz,12,7,58.333333333333336,2,"{'slow-waltz': 7, 'rumba': 5}"
+81,slow-waltz,14,12,85.71428571428571,3,"{'slow-waltz': 12, 'slowfox': 1, 'rumba': 1}"
+82,slow-waltz,22,18,81.81818181818183,3,"{'slow-waltz': 18, 'rumba': 3, 'viennese-waltz': 1}"
+83,slow-waltz,233,225,96.56652360515021,3,"{'slow-waltz': 225, 'rumba': 7, 'viennese-waltz': 1}"
+84,slow-waltz,30,30,100.0,1,{'slow-waltz': 30}
+85,slow-waltz,501,488,97.40518962075848,3,"{'slow-waltz': 488, 'rumba': 12, 'viennese-waltz': 1}"
+86,slow-waltz,164,153,93.29268292682927,4,"{'slow-waltz': 153, 'viennese-waltz': 5, 'rumba': 5, 'paso-doble': 1}"
+87,slow-waltz,1498,1457,97.2630173564753,3,"{'slow-waltz': 1457, 'viennese-waltz': 37, 'rumba': 4}"
+88,slow-waltz,233,146,62.66094420600859,3,"{'slow-waltz': 146, 'viennese-waltz': 47, 'rumba': 40}"
+89,slow-waltz,4,4,100.0,1,{'slow-waltz': 4}
+90,slow-waltz,113,88,77.87610619469027,5,"{'slow-waltz': 88, 'viennese-waltz': 12, 'rumba': 9, 'samba': 3, 'slowfox': 1}"
+91,rumba,35,17,48.57142857142857,4,"{'rumba': 17, 'slow-waltz': 16, 'slowfox': 1, 'samba': 1}"
+92,rumba,158,147,93.0379746835443,4,"{'rumba': 147, 'slow-waltz': 7, 'samba': 2, 'cha-cha': 2}"
+94,rumba,28,15,53.57142857142857,7,"{'rumba': 15, 'slow-waltz': 3, 'viennese-waltz': 2, 'slowfox': 2, 'quickstep': 2, 'samba': 2, 'cha-cha': 2}"
+95,rumba,277,265,95.66787003610109,6,"{'rumba': 265, 'samba': 6, 'slow-waltz': 2, 'quickstep': 2, 'slowfox': 1, 'cha-cha': 1}"
+96,rumba,11,11,100.0,1,{'rumba': 11}
+97,rumba,262,240,91.6030534351145,7,"{'rumba': 240, 'samba': 12, 'quickstep': 3, 'slow-waltz': 2, 'viennese-waltz': 2, 'cha-cha': 2, 'slowfox': 1}"
+98,rumba,117,49,41.88034188034188,5,"{'rumba': 49, 'samba': 47, 'quickstep': 17, 'cha-cha': 3, 'slow-waltz': 1}"
+99,rumba,6,5,83.33333333333334,2,"{'rumba': 5, 'samba': 1}"
+100,rumba,2190,1332,60.82191780821918,6,"{'rumba': 1332, 'samba': 794, 'quickstep': 49, 'cha-cha': 8, 'slowfox': 6, 'tango': 1}"
+101,rumba,6,4,66.66666666666666,2,"{'rumba': 4, 'samba': 2}"
+102,samba,1124,1044,92.88256227758008,6,"{'samba': 1044, 'rumba': 55, 'quickstep': 18, 'slowfox': 4, 'cha-cha': 2, 'paso-doble': 1}"
+103,rumba,227,136,59.91189427312775,6,"{'rumba': 136, 'samba': 60, 'cha-cha': 18, 'slowfox': 9, 'quickstep': 3, 'tango': 1}"
+104,rumba,4,3,75.0,2,"{'rumba': 3, 'samba': 1}"
+105,rumba,48,21,43.75,5,"{'rumba': 21, 'samba': 15, 'slowfox': 6, 'quickstep': 3, 'cha-cha': 3}"
+107,rumba,80,36,45.0,8,"{'rumba': 36, 'slowfox': 21, 'samba': 10, 'cha-cha': 5, 'quickstep': 3, 'tango': 2, 'paso-doble': 2, 'jive': 1}"
+108,slowfox,1,1,100.0,1,{'slowfox': 1}
+109,slowfox,48,25,52.083333333333336,5,"{'slowfox': 25, 'rumba': 7, 'samba': 6, 'cha-cha': 5, 'paso-doble': 5}"
+110,cha-cha,6,3,50.0,3,"{'cha-cha': 3, 'slowfox': 2, 'jive': 1}"
+111,slowfox,660,626,94.84848484848484,7,"{'slowfox': 626, 'cha-cha': 16, 'rumba': 7, 'tango': 6, 'samba': 3, 'quickstep': 1, 'paso-doble': 1}"
+112,slowfox,24,24,100.0,1,{'slowfox': 24}
+113,slowfox,322,306,95.03105590062113,6,"{'slowfox': 306, 'cha-cha': 7, 'paso-doble': 4, 'tango': 2, 'rumba': 2, 'jive': 1}"
+114,slowfox,5,5,100.0,1,{'slowfox': 5}
+115,slowfox,1182,1105,93.48561759729273,8,"{'slowfox': 1105, 'paso-doble': 33, 'cha-cha': 26, 'tango': 6, 'samba': 4, 'rumba': 4, 'jive': 3, 'slow-waltz': 1}"
+117,slowfox,20,18,90.0,2,"{'slowfox': 18, 'cha-cha': 2}"
+118,slowfox,322,158,49.06832298136646,5,"{'slowfox': 158, 'paso-doble': 139, 'cha-cha': 14, 'tango': 8, 'jive': 3}"
+119,slowfox,5,3,60.0,3,"{'slowfox': 3, 'tango': 1, 'jive': 1}"
+120,cha-cha,662,412,62.2356495468278,8,"{'cha-cha': 412, 'paso-doble': 149, 'slowfox': 48, 'tango': 41, 'samba': 4, 'rumba': 4, 'jive': 3, 'viennese-waltz': 1}"
+121,cha-cha,3,2,66.66666666666666,2,"{'cha-cha': 2, 'tango': 1}"
+122,cha-cha,257,207,80.54474708171206,5,"{'cha-cha': 207, 'tango': 38, 'paso-doble': 8, 'slowfox': 2, 'jive': 2}"
+124,cha-cha,21,16,76.19047619047619,3,"{'cha-cha': 16, 'tango': 4, 'rumba': 1}"
+125,cha-cha,1852,1660,89.6328293736501,8,"{'cha-cha': 1660, 'tango': 175, 'jive': 8, 'viennese-waltz': 2, 'samba': 2, 'rumba': 2, 'paso-doble': 2, 'slowfox': 1}"
+126,tango,6,5,83.33333333333334,2,"{'tango': 5, 'cha-cha': 1}"
+128,tango,1538,1465,95.25357607282184,5,"{'tango': 1465, 'cha-cha': 52, 'jive': 18, 'slowfox': 2, 'viennese-waltz': 1}"
+129,tango,7,7,100.0,1,{'tango': 7}
+130,tango,88,62,70.45454545454545,5,"{'tango': 62, 'jive': 18, 'cha-cha': 5, 'samba': 2, 'slow-waltz': 1}"
+133,tango,60,34,56.666666666666664,6,"{'tango': 34, 'jive': 18, 'cha-cha': 4, 'viennese-waltz': 2, 'slowfox': 1, 'rumba': 1}"
+135,rumba,1,1,100.0,1,{'rumba': 1}
+136,jive,33,28,84.84848484848484,5,"{'jive': 28, 'rumba': 2, 'tango': 1, 'samba': 1, 'cha-cha': 1}"
+140,jive,21,19,90.47619047619048,3,"{'jive': 19, 'viennese-waltz': 1, 'slowfox': 1}"
+143,jive,54,52,96.29629629629629,2,"{'jive': 52, 'rumba': 2}"
+146,jive,24,20,83.33333333333334,3,"{'jive': 20, 'samba': 3, 'cha-cha': 1}"
+150,jive,37,20,54.054054054054056,4,"{'jive': 20, 'viennese-waltz': 12, 'rumba': 3, 'samba': 2}"
+154,jive,76,66,86.8421052631579,4,"{'jive': 66, 'viennese-waltz': 5, 'samba': 3, 'rumba': 2}"
+156,jive,1,1,100.0,1,{'jive': 1}
+158,jive,87,63,72.41379310344827,4,"{'jive': 63, 'viennese-waltz': 17, 'rumba': 4, 'samba': 3}"
+160,jive,3,3,100.0,1,{'jive': 3}
+162,jive,128,100,78.125,6,"{'jive': 100, 'viennese-waltz': 19, 'rumba': 6, 'slow-waltz': 1, 'quickstep': 1, 'samba': 1}"
+164,jive,1,1,100.0,1,{'jive': 1}
+167,jive,404,328,81.1881188118812,7,"{'jive': 328, 'viennese-waltz': 44, 'slow-waltz': 20, 'samba': 6, 'rumba': 3, 'slowfox': 2, 'quickstep': 1}"
+169,jive,3,2,66.66666666666666,2,"{'jive': 2, 'slow-waltz': 1}"
+171,jive,1282,1066,83.15132605304211,8,"{'jive': 1066, 'viennese-waltz': 194, 'slow-waltz': 11, 'rumba': 6, 'paso-doble': 2, 'quickstep': 1, 'samba': 1, 'cha-cha': 1}"
+174,viennese-waltz,51,47,92.15686274509804,3,"{'viennese-waltz': 47, 'slow-waltz': 3, 'samba': 1}"
+176,viennese-waltz,913,819,89.70427163198248,6,"{'viennese-waltz': 819, 'jive': 57, 'rumba': 15, 'slow-waltz': 11, 'samba': 10, 'slowfox': 1}"
+179,viennese-waltz,2,2,100.0,1,{'viennese-waltz': 2}
+182,viennese-waltz,113,62,54.86725663716814,6,"{'viennese-waltz': 62, 'rumba': 19, 'quickstep': 13, 'samba': 12, 'jive': 5, 'paso-doble': 2}"
+185,quickstep,2,1,50.0,2,"{'quickstep': 1, 'rumba': 1}"
+187,quickstep,32,14,43.75,5,"{'quickstep': 14, 'viennese-waltz': 7, 'samba': 5, 'rumba': 4, 'jive': 2}"
+188,quickstep,5,3,60.0,3,"{'quickstep': 3, 'viennese-waltz': 1, 'samba': 1}"
+194,quickstep,206,142,68.93203883495146,3,"{'quickstep': 142, 'samba': 37, 'rumba': 27}"
+197,quickstep,2,2,100.0,1,{'quickstep': 2}
+200,quickstep,1922,1565,81.42559833506763,5,"{'quickstep': 1565, 'samba': 322, 'rumba': 30, 'slowfox': 4, 'paso-doble': 1}"
+203,quickstep,2,2,100.0,1,{'quickstep': 2}
+207,quickstep,162,100,61.72839506172839,4,"{'quickstep': 100, 'samba': 59, 'rumba': 2, 'slowfox': 1}"
+214,quickstep,5,3,60.0,2,"{'quickstep': 3, 'samba': 2}"

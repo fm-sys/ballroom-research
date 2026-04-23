@@ -1,0 +1,20 @@
+# Requirements
+# install with:
+# pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cu118
+
+librosa==0.11.0
+numpy==1.26.4 #2.3.4
+Pillow==12.0.0
+# PyAudioWPatch==0.2.12.7 not available on PyPI for linux, install manually if needed
+pygame==2.6.1
+readchar==4.2.1
+rtpt==0.0.4
+torch==2.7.1+cu118
+torchvision==0.22.1+cu118
+tqdm==4.67.1
+seaborn==0.13.2
+problog==2.2.9
+captum==0.8.0
+grad-cam==1.5.5
+pyswip==0.3.3
+# pip install git+https://github.com/CPJKU/madmom
